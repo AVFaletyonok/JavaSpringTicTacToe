@@ -52,4 +52,9 @@ Tic-tac-toe (American English), noughts and crosses (Commonwealth English), or X
   - A repository to work with the storage class.  
   - A service to work with the repository.  
 
+A finished game:
 ![App.png](materials%2Fpictures%2FApp.png)
+  
+
+2 simultaneous games:
+![2_simultaneous_games.png](materials%2Fpictures%2F2_simultaneous_games.png)
